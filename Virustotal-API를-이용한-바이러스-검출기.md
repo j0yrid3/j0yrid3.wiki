@@ -4,7 +4,8 @@ Virustotal API를 이용한 바이러스 검출기
 
 사용방법의 경우 파일이 있는 경로에서 
 python finder.py [사용할 절대 경로입력]
-
+---------------------------------------------
+<code>
 `# -*- coding: cp949 -*-
 import postfile
 import simplejson
@@ -135,6 +136,24 @@ for i in range (len(arr)):
     time.sleep(3)
     print("complete")
     j = 0 # 새로운파일 카운트 초기화
-    spray = []`
+    spray = []
+<pre>`
 
 <img src='http://www.dotgabi.org/board/files/attach/images/3337/752/089/6417ef0ab2a5473f92b9a718c34c1905.JPG'>
+해당 프로그램 사용 화면이다
+
+<img src='http://www.dotgabi.org/board/files/attach/images/3337/752/089/c517869f6dbe67ccb0eebb02a306c460.JPG'>
+완료후 저장된 엑셀파일
+
+<img src='http://www.dotgabi.org/board/files/attach/images/3337/752/089/2efa14fd5869c0fb97d117379972a68c.JPG'>
+엑셀에 저장된 데이터 형태
+
+REFERENCE
+
+xlwt 참조 http://lorieliot.tistory.com/1
+엑셀 형식 참조 http://ifyourfriendishacker.tistory.com/2
+virustotal API사용법 참조 http://izigom.tistory.com/175
+Github 사용법 참조 http://blog.naver.com/gkgk0231/221029231687
+python dictionary 참조
+http://blog.naver.com/kmkim1222/220989489639
+http://skysince.tistory.com/15
